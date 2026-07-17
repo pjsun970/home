@@ -1,0 +1,6 @@
+{
+  "name": "홈피어때",
+  "description": "홈페이지 디자인 및 웹사이트 제작 전문 서비스 '홈피어때'의 공식 반응형 웹사이트 및 관리자 커스터마이징 대시보드",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

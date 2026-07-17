@@ -1,0 +1,83 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&family=Noto+Sans+KR:wght@300;400;500;700;900&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Space+Grotesk:wght@400;500;600;700&family=Syne:wght@500;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Noto Sans KR', 'Montserrat', ui-sans-serif, system-ui, sans-serif;
+  --font-display: 'Space Grotesk', 'Syne', 'Noto Sans KR', sans-serif;
+  --font-serif: 'Playfair Display', 'ChosunGu', serif;
+  --font-mono: 'Fira Code', monospace;
+  
+  --color-brand: var(--primary-color, #3b82f6);
+  --color-brand-hover: var(--primary-color-hover, #2563eb);
+  --color-brand-light: var(--primary-color-light, rgba(59, 130, 246, 0.1));
+}
+
+/* Custom scrollbar and ambient animation classes */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0a0a0c;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1e1e24;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #2f2f3a;
+}
+
+@keyframes pulse-slow {
+  0%, 100% {
+    opacity: 0.15;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.25;
+    transform: scale(1.05);
+  }
+}
+
+.animate-pulse-slow {
+  animation: pulse-slow 8s ease-in-out infinite;
+}
+
+/* Glassmorphism utility */
+.backdrop-blur-custom {
+  backdrop-filter: blur(12px);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #020617;
+  color: #f3f4f6;
+  font-family: var(--font-sans);
+}
+
+/* Sleek Interface Theme Utilities */
+.border-sleek {
+  border-color: rgba(30, 58, 138, 0.3); /* border-blue-900/30 */
+}
+
+.bg-sleek-card {
+  background-color: rgba(15, 23, 42, 0.4); /* bg-slate-900/40 */
+  backdrop-filter: blur(12px);
+}
+
+.shadow-sleek {
+  box-shadow: 0 25px 50px -12px rgba(30, 58, 138, 0.2); /* shadow-blue-900/20 */
+}
+
+.text-gradient-sleek {
+  background-image: linear-gradient(to right, var(--color-brand, #3b82f6), var(--color-brand-hover, #2563eb));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
